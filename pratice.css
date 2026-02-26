@@ -1,0 +1,19 @@
+.main_container {
+  background-color: aqua;
+  display: flex;
+  justify-content: center;
+}
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 1300px;
+  height: fit-content;
+  background-color: red;
+}
+.box {
+  width: 400px;
+  height: 400px;
+  background-color: rgb(151, 91, 12);
+  border-color: black;
+}
